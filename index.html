@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="calculator">
+        <div class="display" id="display">0</div>
+
+        <div class="buttons">
+
+            <button class="func" onclick="clearAll()">AC</button>
+            <button class="func" onclick="backspace()">←</button>
+            <button class="func" onclick="press('%')">%</button>
+            <button class="op" onclick="press('/')">÷</button>
+
+            <button onclick="press('7')">7</button>
+            <button onclick="press('8')">8</button>
+            <button onclick="press('9')">9</button>
+            <button class="op" onclick="press('*')">×</button>
+
+            <button onclick="press('4')">4</button>
+            <button onclick="press('5')">5</button>
+            <button onclick="press('6')">6</button>
+            <button class="op" onclick="press('-')">−</button>
+
+            <button onclick="press('1')">1</button>
+            <button onclick="press('2')">2</button>
+            <button onclick="press('3')">3</button>
+            <button class="op" onclick="press('+')">+</button>
+
+            <button onclick="press('0')" class="zero">0</button>
+            <button onclick="press('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+            <button class="func" onclick="sqrt()">√</button>
+            <button class="func" onclick="square()">x²</button>
+
+        </div>
+    </div>
+
+    <div class="history">
+    <h2>History</h2>
+
+    <ul id="historyList"></ul>
+
+    <button class="clear-history" onclick="clearHistory()">Clear History</button>
+
+    
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
